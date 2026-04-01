@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My New HTML Page</title>
+    <style>
+      body { background-color: lightblue; }
+      h1 { color: navy; }
+      p { color: red; }
+      h1 ~ p { color: green; }
+      button[dis] {
+        background: gray;
+        color: white;
+      }
+      .circle {
+        width: 100px;
+        height: 100px;
+        background: orange;
+        border-radius: 10%;
+        display: inline-block;
+        margin: 20px 0;
+        transition: 5s;
+        flex: 1;
+      }
+      .circle:nth-child(2) {
+        flex: 2;
+      }
+      .circle:hover {
+        background: purple;
+        box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      }
+      
+    </style>
+</head>
+<body>
+    <p>This is my first paragraph.</p>
+    <h1>Welcome to My New HTML Page</h1>
+    <p>This is my first HTML page.</p>
+    <button dis>Can't Click Me</button>
+    <p>This is my second paragraph.</p>
+    <h2>This is my third heading.</h2>
+    <p>This is my fourth paragraph.</p>
+    <button>Click Me</button>
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <!-- hover -->
+    
+</body>
+</html> 
